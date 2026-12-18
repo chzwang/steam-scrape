@@ -1,16 +1,15 @@
 [project]
 name = "steam-scrape"
 version = "0.1.0"
-description = "Steam Scrape is a project meant to compile and collec all GameIDS for analysis.
-Additionally, the goal is to add on an analysis of the amount and type of AI being used in development."
+description = "Steam Scrape is a project meant to compile and collec all GameIDS for analysis. Additionally, the goal is to add on an analysis of the amount and type of AI being used in development."
 readme = "README.md"
 authors = [
     { name = "Charles" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.12"
 dependencies = [
     "beautifulsoup4>=4.15.0",
-    "psycopg-binary>=3.3.10",
+    "psycopg[binary]>=3.3.10",
     "python-dotenv>=1.2.4",
     "requests>=2.34.2",
 ]

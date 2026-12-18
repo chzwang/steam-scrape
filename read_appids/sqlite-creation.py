@@ -6,7 +6,8 @@ import os
 
 os.makedirs("databases", exist_ok=True)
 
-game_ids_url = 'https://raw.githubusercontent.com/jsnli/steamappidlist/refs/heads/master/data/games_appid.json'
+#game_ids_url = 'https://raw.githubusercontent.com/jsnli/steamappidlist/refs/heads/master/data/games_appid.json'
+#Read IDs from the creation of appids
 
 def read_game_json(url=game_ids_url):
     response = requests.get(url)
